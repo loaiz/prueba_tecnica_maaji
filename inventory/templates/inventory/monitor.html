@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monitor de Tareas - Maaji</title>
+    <link rel="stylesheet" href="/static/css/monitor.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">MAAJI</h1>
+            <p class="subtitle">Monitor de Tareas en Tiempo Real</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+
+            <!-- Tareas Activas -->
+            <section class="section">
+                <h2 class="section-title"> Tareas Activas</h2>
+                <div id="active-tasks" class="tasks-grid">
+                    <!-- Las tareas se cargarán dinámicamente con JavaScript -->
+                    <div class="empty-state">
+                        <p>No hay tareas activas en este momento</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tareas Completadas Recientemente -->
+            <section class="section">
+                <h2 class="section-title"> Completadas Recientemente</h2>
+                <div id="completed-tasks" class="tasks-grid">
+                    <div class="empty-state">
+                        <p>No hay tareas completadas recientemente</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Historial -->
+            <section class="section">
+                <h2 class="section-title"> Historial de Tareas</h2>
+                <div class="table-container">
+                    <table class="history-table">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Material</th>
+                                <th>Productos</th>
+                                <th>Tiempo</th>
+                                <th>Estado</th>
+                                <th>Fecha</th>
+                            </tr>
+                        </thead>
+                        <tbody id="history-tbody">
+                            <tr>
+                                <td colspan="6" class="empty-state">No hay historial disponible</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Maaji - Sistema de Gestión de Materiales</p>
+        </div>
+    </footer>
+
+    <script src="/static/js/monitor.js"></script>
+</body>
+
+</html>
